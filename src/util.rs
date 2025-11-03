@@ -5,3 +5,6 @@ pub fn vk(vks: &[String], s: String) -> Option<String> {
         None
     }
 }
+
+
+
